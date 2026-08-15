@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 Hi there, I'm **Gondi Naga Sai Skandan** 👋<br><br>* 🎓 B.Tech student specializing in **Artificial Intelligence & Machine Learning**.<br>* 💻 Passionate about **AI, Machine Learning, Data Analytics, and technology**.<br>* 🌱 Currently building my foundation in **Python and programming**.<br>* 📊 Interested in **data-driven applications and intelligent solutions**.<br>* 🤖 Exploring the fundamentals of **Artificial Intelligence & Machine Learning**.<br>* 🧠 Continuously improving my **problem-solving and technical skills**.<br>* 🔧 Learning **Git & GitHub** and working towards building practical projects.<br>* 🚀 Interested in applying technology to **real-world problems**.<br>* 🤝 Open to **learning, collaborating, and contributing to meaningful projects**.<br>* 🎯 My goal is to grow into a skilled **AI/ML professional** through continuous learning and hands-on experience.<br>
 
 
